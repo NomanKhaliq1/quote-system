@@ -1,0 +1,12 @@
+{
+  "title": "Quote System Plugin",
+  "description": "WooCommerce request-for-quote system with inline product forms, session/user cart, AJAX add/remove, and single-submit quote requests stored as a custom post type.",
+  "techTags": ["PHP", "WordPress", "WooCommerce", "Plugin", "AJAX", "CSS", "Admin UI"],
+  "source": "github",
+  "category": "PHP",
+  "live_url": "",
+  "repo_name": "quote-system",
+  "repo_link": true,
+  "image": "/projects/quote-system.webp",
+  "fetch": true
+}

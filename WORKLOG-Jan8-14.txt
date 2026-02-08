@@ -1,0 +1,37 @@
+# Quote System Plugin Worklog (Jan 8-14)
+
+Date: Jan 8
+- Initial plugin scaffold and core structure.
+- Registered quote_request custom post type.
+- Replaced WooCommerce add-to-cart with quote form on product pages.
+- Added base frontend assets (CSS/JS) and inline quote form rendering.
+
+Date: Jan 9
+- Built quote submission flow (AJAX) and quote storage in CPT.
+- Added admin meta box to show quote details, requirements, and uploaded artwork.
+- Added mini quote/cart UI (icon, dropdown) and sidebar styling.
+- Added email settings page (To/CC/BCC/Subject/Body) and placeholders.
+- Fixed critical error related to missing mini cart hook.
+
+Date: Jan 12
+- Created multiple form templates + shortcodes (Corrugated, Display, Folding Carton, Insert, Mailer Bag, Paper Bag, Pouches, Restaurant variants, Reusable Bag, Rigid Box).
+- Added dropdown options and quantity lists per form.
+- Added required field behavior and consistent placeholders.
+- Added account endpoint in child theme (My Quotes) with list and detail view.
+
+Date: Jan 13
+- Adjusted My Account quote list to show one row per quote order (multi-item summary).
+- Added quote details view with item-level fields and editable inputs.
+- Added remove item from cart on quote-request page (AJAX) and real-time UI updates.
+- Added admin docs page (Quote Docs) listing shortcodes and flow summary.
+- Cleaned up menu label rendering in My Account.
+
+Date: Jan 14
+- Added account details fields for logged-in users (quote contact details) and auto-fill on submit.
+- Ensured guest and logged-in flows both collect and persist contact fields.
+- Normalized email send to single summary email per submit.
+- UI polish: button styles, message styles, sidebar behavior, and real-time empty state.
+
+Notes:
+- Email body uses settings if provided; otherwise fallback summary is used.
+- Quote cart is session/user-meta backed; final submit creates a single quote_request with all items.
