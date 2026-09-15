@@ -8,5 +8,6 @@
   "repo_name": "quote-system",
   "repo_link": true,
   "image": "/projects/quote-system.webp",
+  "featured": true,
   "fetch": true
 }
